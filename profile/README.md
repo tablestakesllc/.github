@@ -53,9 +53,9 @@ Details are shared with partners and subscribers first.
 
 ## Licensing
 
-Our software is proprietary. Source repositories in this organization are maintained for internal
-development, partner integrations, and authorized contributors. All rights reserved.
-See individual repository `LICENSE` files for terms.
+Most repositories in this organization are proprietary. Source code is maintained for internal development, partner integrations, and authorized contributors.
+
+Some projects are released under open-source licenses — see each repository's `LICENSE` file for the terms that apply. Where a `LICENSE` file specifies an open-source license (such as Apache 2.0), those terms govern that repository.
 
 ---
 
